@@ -58,3 +58,11 @@ OpenACC and OpenMP use compiler directives to make parallel programming easier. 
 Code portability means that the same program can be used on different platforms. Performance portability is more difficult because the same code does not always achieve the same performance on different hardware.
 
 This lab showed me that having the source code is not always enough. The correct compiler, libraries, drivers and hardware are also needed.
+
+##Bonus-GPU architecture evolution
+GPUs were originally designed mainly for graphics processing. Over time, they became much more powerful and started being used for general computing as well.
+- Early GPUs:Mainly handled graphics operations such as drawing images and rendering 3D scenes.
+- Programmable GPUs: Developers gained more control over how GPUs processed graphics.
+- General-purpose GPUs: Technologies such as CUDA and OpenCL allowed GPUs to perform calculations outside graphics.
+- Modern GPUs: Newer architectures have many processing cores, faster memory and specialized hardware for tasks such as AI, ray tracing and scientific computing.
+Modern GPUs are no longer used only for graphics. They are also important for artificial intelligence, simulations, data processing and many other demanding tasks.
