@@ -24,7 +24,7 @@ The average runtimes I got were:
 | StreamTriad_kern3 | 0.056744 s |
 
 The fastest version was `StreamTriad_kern3`, with an average runtime of 0.056744 seconds.
-[Screenshot:](screenshots-week10/openacc-test.png)
+![Screenshot:](screenshots-week10/openacc-test.png)
 
 ## 2. OpenMP
 
