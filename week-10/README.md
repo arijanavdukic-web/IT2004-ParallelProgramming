@@ -25,6 +25,7 @@ The average runtimes I got were:
 
 The fastest version was `StreamTriad_kern3`, with an average runtime of 0.056744 seconds.
 ![Screenshot:](screenshots-week10/openacc-test.png)
+![Screenshot:](screenshots-week10/openacc-test2.png)
 
 ## 2. OpenMP
 
@@ -34,6 +35,8 @@ I also tried the alternative Makefile. After changing the unsupported option, co
 
 This means that the provided OpenMP GPU offloading setup could not be compiled in my environment.
 
+![Screenshot:](screenshots-week10/omp-test.png)
+
 ## 3. OpenCL
 
 The OpenCL example compiled successfully. However, when I tried to run it, execution failed.
@@ -41,6 +44,8 @@ The OpenCL example compiled successfully. However, when I tried to run it, execu
 The program could not find a device of the requested type. The error message also showed that the provided EZCL helper library supports only AMD or NVIDIA devices.
 
 My virtual machine does not have a supported AMD or NVIDIA GPU available to this program. Therefore, the example could not execute.
+![Screenshot:](screenshots-week10/ocl-test1.png)
+![Screenshot:](screenshots-week10/ocl-test2.png)
 
 ## 4. CUDA
 
@@ -49,6 +54,8 @@ I tried to compile the CUDA example using the provided Makefile.
 Compilation failed because the `nvcc` command was not found. This means that the NVIDIA CUDA Toolkit is not installed in my Debian virtual machine.
 
 CUDA requires the NVIDIA compiler and compatible NVIDIA GPU hardware and drivers to run GPU programs.
+
+![Screenshot:](screenshots-week10/cuda-test.png)
 
 ## Portability
 
