@@ -64,9 +64,9 @@ GPUs were originally designed mainly for graphics processing. Over time, they be
  ### Early GPUs:
 - Mainly handled graphics operations such as drawing images and rendering 3D scenes.
 ### Programmable GPUs: 
--Developers gained more control over how GPUs processed graphics.
+- Developers gained more control over how GPUs processed graphics.
 ### General-purpose GPUs: 
--Technologies such as CUDA and OpenCL allowed GPUs to perform calculations outside graphics.
+- Technologies such as CUDA and OpenCL allowed GPUs to perform calculations outside graphics.
 ### Modern GPUs:
 - Newer architectures have many processing cores, faster memory and specialized hardware for tasks such as AI, ray tracing and scientific computing.
 Modern GPUs are no longer used only for graphics. They are also important for artificial intelligence, simulations, data processing and many other demanding tasks.
